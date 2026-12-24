@@ -1,6 +1,8 @@
+using Microsoft.EntityFrameworkCore;
+using bank;
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllers();
-//add dbcontext
+builder.Services.AddDbContext<bank.DBcontext>();
 var app = builder.Build();
 
 
