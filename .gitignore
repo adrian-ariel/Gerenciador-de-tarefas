@@ -6,3 +6,4 @@ obj/
 appsettings.*.local.json
 .env
 /Auth
+/Migrations
